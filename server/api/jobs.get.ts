@@ -39,8 +39,6 @@ export default defineEventHandler((event) => {
       items = items.filter((job) =>
         job.title.toLowerCase().includes(query.search?.toLowerCase())
       );
-
-      console.log(items);
     }
 
     if (query.sort_by) {
